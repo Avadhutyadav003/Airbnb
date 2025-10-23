@@ -1,0 +1,19 @@
+<% layout("/layouts/bolierplate")%>
+    <div class="row mt-5">
+        <div class="col-6 offset-3">
+            <h1 class="col-6 offset-4">LOGIN</h1>
+            <form action="/login" novalidate class="needs-validation" method="post">
+                    <div class="mb-3">
+                        <label for="username" class="form-label">Username</label>
+                        <input type="text" placeholder="Enter Username" name="username" class="form-control"
+                            required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" placeholder="Create your password" name="password" class="form-control"
+                            required>
+                    </div>
+                    <button class="btn btn-dark">LOGIN</button>
+            </form>
+        </div>
+    </div>
